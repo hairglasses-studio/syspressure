@@ -1,5 +1,7 @@
 # syspressure
 
+[![ci](https://github.com/hairglasses-studio/syspressure/actions/workflows/ci.yml/badge.svg)](https://github.com/hairglasses-studio/syspressure/actions/workflows/ci.yml) [![Go Reference](https://pkg.go.dev/badge/github.com/hairglasses-studio/syspressure.svg)](https://pkg.go.dev/github.com/hairglasses-studio/syspressure) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Cross-platform disk, memory, and goroutine status checks plus a
 Low/Medium/High/Critical load and memory pressure classifier for
 long-running agentic or batch workloads — the kind of thing you want
@@ -94,6 +96,30 @@ See [`example/main.go`](example/main.go) for a runnable snapshot (`go run
 
 Disk stats (`Check`) use `syscall.Statfs` and work on any Unix the Go
 `syscall` package supports.
+
+## Status
+
+No tagged releases yet. The API may change before v1.0.
+
+## Related
+
+Part of a set of small Go packages for running fleets of coding agents:
+
+- [mcp-gateway](https://github.com/hairglasses-studio/mcp-gateway): JSON-RPC reverse proxy for MCP servers
+- [hook-runner](https://github.com/hairglasses-studio/hook-runner): governed hook execution for agent tool use
+- [agent-patterns](https://github.com/hairglasses-studio/agent-patterns): multi-agent coordination primitives
+- [durable-recovery](https://github.com/hairglasses-studio/durable-recovery): crash recovery and resume for agent sessions
+- [leasequeue](https://github.com/hairglasses-studio/leasequeue): crash-safe work leases with fencing tokens
+- [worktree-isolate](https://github.com/hairglasses-studio/worktree-isolate): git worktrees for parallel agents
+- [agentloop](https://github.com/hairglasses-studio/agentloop): guarded control loop with budget enforcement
+- [agent-consensus](https://github.com/hairglasses-studio/agent-consensus): quorum before an agent acts
+- [provider-quota](https://github.com/hairglasses-studio/provider-quota): LLM rate-limit headroom signal
+- [provider-shim](https://github.com/hairglasses-studio/provider-shim): one interface over the Claude, Codex and Gemini CLIs
+- [browserctl](https://github.com/hairglasses-studio/browserctl): Chrome DevTools Protocol reliability facade
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report security issues as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
